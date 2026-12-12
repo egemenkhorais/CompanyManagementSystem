@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict z93iwpbk3USwzDJkuCRzJ9cn1OKK0Gd0VfwsaKeRVBMGWZoeUb2q6ivs2La9LPm
+\restrict rjAKYaGgpoAoP1wgWoaiWMbwkdTBgb19kjCuSKZXR22TJdbr4chrFVllKKeIw0C
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12 (Debian 17.12-1.pgdg13+1)
@@ -2492,5 +2492,5 @@ ALTER DEFAULT PRIVILEGES FOR ROLE supabase_admin IN SCHEMA public GRANT ALL ON T
 -- PostgreSQL database dump complete
 --
 
-\unrestrict z93iwpbk3USwzDJkuCRzJ9cn1OKK0Gd0VfwsaKeRVBMGWZoeUb2q6ivs2La9LPm
+\unrestrict rjAKYaGgpoAoP1wgWoaiWMbwkdTBgb19kjCuSKZXR22TJdbr4chrFVllKKeIw0C
 
